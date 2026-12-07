@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power Protocol — Website Wireframe (desktop and mobile)</title>
+<style>
+  /* Project documentation only. This page is not part of the public website. */
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 32px; background: #f3f1ee; color: #222; font: 13px/1.4 Arial, Helvetica, sans-serif; }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  .sub { margin: 0 0 24px; color: #555; max-width: 70ch; }
+  .boards { display: flex; gap: 40px; align-items: flex-start; flex-wrap: wrap; }
+  .board h2 { margin: 0 0 10px; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+  .frame { background: #fff; border: 2px solid #222; }
+  .desktop .frame { width: 760px; }
+  .mobile .frame { width: 280px; }
+  .sec { position: relative; padding: 14px; border-bottom: 2px solid #222; }
+  .sec:last-child { border-bottom: 0; }
+  .sec.alt { background: #ecebe8; }
+  .tag { display: inline-block; margin-bottom: 8px; padding: 2px 8px; background: #222; color: #fff; font-size: 11px; font-weight: bold; letter-spacing: .06em; text-transform: uppercase; }
+  .b { display: flex; align-items: center; justify-content: center; min-height: 34px; padding: 6px 8px; border: 1.5px solid #555; background: #fafafa; text-align: center; font-size: 11.5px; }
+  .b.img { background: repeating-linear-gradient(45deg, #dcdad6 0 8px, #cfcdc8 8px 16px); font-weight: bold; }
+  .b.h { justify-content: flex-start; border: 0; background: none; padding: 0; font-size: 17px; font-weight: bold; text-transform: uppercase; text-align: left; line-height: 1.1; }
+  .b.t { justify-content: flex-start; border: 0; background: none; padding: 0; color: #555; text-align: left; }
+  .b.btn { min-height: 28px; background: #222; color: #fff; border-color: #222; font-weight: bold; }
+  .b.btn.ghost { background: #fff; color: #222; }
+  .b.pill { min-height: 24px; border-radius: 99px; }
+  .row { display: flex; gap: 8px; }
+  .row > * { flex: 1; }
+  .row.fit > * { flex: none; }
+  .col { display: flex; flex-direction: column; gap: 8px; }
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .g4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .rail { flex: none !important; width: 34px; border-right: 1.5px solid #555; font-weight: bold; font-size: 15px; }
+  .rail small { display: block; margin-top: 6px; writing-mode: vertical-rl; font-size: 9px; letter-spacing: .15em; text-transform: uppercase; color: #555; }
+  .mrail { padding-bottom: 6px; margin-bottom: 8px; border-bottom: 1.5px solid #555; font-weight: bold; }
+  .mrail small { margin-left: 8px; font-size: 9px; letter-spacing: .15em; text-transform: uppercase; color: #555; }
+  .note { margin-top: 20px; max-width: 90ch; color: #444; }
+  .note li { margin-bottom: 4px; }
+  @media print { body { padding: 12px; background: #fff; } .boards { gap: 20px; } .desktop .frame { width: 620px; } .mobile .frame { width: 240px; } }
+</style>
+</head>
+<body>
+  <h1>Power Protocol — Website Wireframe</h1>
+  <p class="sub">Low-fidelity layout of the one-page site as built (index.html). Left: desktop, 1281px and wider. Right: phone, 640px and narrower. Hatched boxes are photographs. Tablet behaviour is listed in the notes below.</p>
+
+  <div class="boards">
+
+    <!-- ================= DESKTOP ================= -->
+    <div class="board desktop">
+      <h2>Desktop</h2>
+      <div class="frame">
+
+        <div class="sec">
+          <span class="tag">1 · Navigation (fixed)</span>
+          <div class="row fit" style="justify-content:space-between;align-items:center">
+            <div class="b h" style="font-size:13px">Power Protocol</div>
+            <div class="b t">Home · The Coach · Programs · The Method · Athletes · Community · FAQ · Contact</div>
+            <div class="b btn">Start coaching</div>
+          </div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">2 · Hero (full screen height)</span>
+          <div class="row">
+            <div class="col" style="flex:1.1;justify-content:flex-end">
+              <div class="b h" style="font-size:34px">Forged.<br>Not given.</div>
+              <div class="b t">Supporting copy · "Power Protocol — Coaching by Sagnik Das."</div>
+              <div class="row fit"><div class="b btn">Start coaching</div><div class="b btn ghost">Explore programs</div></div>
+            </div>
+            <div class="b img" style="min-height:230px">Coach photo, right 60%, fades into the page. Headline overlaps it.</div>
+          </div>
+          <div class="g4" style="margin-top:10px"><div class="b t">01 Powerlifting</div><div class="b t">02 Powerbuilding</div><div class="b t">03 Bodybuilding</div><div class="b t">04 Return to training</div></div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">3 · Meet the coach</span>
+          <div class="row">
+            <div class="b rail"><div>02<small>The Coach</small></div></div>
+            <div class="b img" style="flex:5;min-height:190px">Deadlift photo, 4:5, gold keyline</div>
+            <div class="col" style="flex:7">
+              <div class="b h">The mind behind<br>the protocol.</div>
+              <div class="b">Lead quote (large)</div>
+              <div class="b t">Two biography paragraphs</div>
+              <div class="b t">Experience statement</div>
+              <div class="b">Facts: coach · experience · coached · service · enquiries</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec alt">
+          <span class="tag">4 · Programs (JavaScript-rendered)</span>
+          <div class="row">
+            <div class="b rail"><div>03<small>Programs</small></div></div>
+            <div class="col">
+              <div class="row"><div class="b h">Choose your<br>protocol.</div><div class="b t">Intro text</div></div>
+              <div class="row fit"><div class="b pill btn">All</div><div class="b pill">Strength</div><div class="b pill">Physique</div><div class="b pill">Return to training</div></div>
+              <div class="b t">Filter status line (live region)</div>
+              <div class="g2">
+                <div class="col"><div class="b img">01 · squat photo</div><div class="b">Powerlifting: tags, description, focus areas, suited to, enquire button</div></div>
+                <div class="col"><div class="b img" style="background:#ddd">02 · plate rings</div><div class="b">Powerbuilding card</div></div>
+                <div class="col"><div class="b img" style="background:#ddd">03 · plate rings</div><div class="b">Bodybuilding card</div></div>
+                <div class="col"><div class="b img" style="background:#ddd">04 · plate rings</div><div class="b">Return to Training card + scope note</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">5 · The method</span>
+          <div class="row">
+            <div class="b rail"><div>04<small>The Method</small></div></div>
+            <div class="col">
+              <div class="row"><div class="b h">Progress is<br>a process.</div><div class="b t">Intro text</div></div>
+              <div class="g4"><div class="b">① Understand your goals</div><div class="b">② Evaluate where you are</div><div class="b">③ Build your plan</div><div class="b">④ Monitor and adjust</div></div>
+              <div class="b h" style="font-size:14px">Patience. Consistency. Intelligent training. Progressive development.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec alt">
+          <span class="tag">6 · Athlete highlights (JavaScript-rendered)</span>
+          <div class="row">
+            <div class="b rail"><div>05<small>Athletes</small></div></div>
+            <div class="col">
+              <div class="row"><div class="b h">Built in training.<br>Tested in competition.</div><div class="b t">Intro text</div></div>
+              <div class="g4"><div class="b img" style="min-height:90px">Ayushman</div><div class="b img">Sresth</div><div class="b img">Indra</div><div class="b img">Ayushman</div></div>
+              <div class="g2"><div class="b h" style="font-size:14px">In their<br>own words</div><div class="b">Quote card: statement, thumbnail, Ayushman</div><div class="b">Quote card: Sresth</div><div class="b">Quote card: Indra</div><div class="b">Quote card: Ayushman</div><div class="b">Quote card: Aham Kundu, client progress</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec alt">
+          <span class="tag">7 · Community (photo mosaic, opens lightbox)</span>
+          <div class="row">
+            <div class="b rail"><div>06<small>Community</small></div></div>
+            <div class="col">
+              <div class="row"><div class="b h">More than<br>a program.</div><div class="b t">Intro text</div></div>
+              <div class="row">
+                <div class="b img" style="flex:1.05;min-height:150px">Student tee (tall centrepiece)</div>
+                <div class="col" style="flex:1.35"><div class="b img" style="flex:1">Competition day</div><div class="b" style="flex:1">"Earned, not sold" merchandise note</div></div>
+                <div class="col"><div class="b img" style="flex:1">Squat</div><div class="b img" style="flex:1">Deadlift</div></div>
+              </div>
+              <div class="row"><div class="b img" style="min-height:70px">On stage</div><div class="b img">Back pose</div><div class="b img">Barbell work</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">8 · FAQ (accordion)</span>
+          <div class="row">
+            <div class="b rail"><div>07<small>FAQ</small></div></div>
+            <div class="col"><div class="b h">Know the<br>process.</div><div class="b t">Intro (stays in view while scrolling)</div></div>
+            <div class="col" style="flex:1.5"><div class="b">Question 1 ＋</div><div class="b">Question 2 ＋</div><div class="b">Question 3 ＋</div><div class="b">Question 4 ＋</div><div class="b">Question 5 ＋</div><div class="b">Question 6 ＋</div></div>
+          </div>
+        </div>
+
+        <div class="sec alt">
+          <span class="tag">9 · Contact</span>
+          <div class="row">
+            <div class="b rail"><div>08<small>Contact</small></div></div>
+            <div class="col">
+              <div class="b h" style="font-size:24px">Your next chapter<br>starts here.</div>
+              <div class="b t">Supporting text</div>
+              <div class="row fit"><div class="b btn">Enquire about coaching ↗</div><div class="b btn ghost">Call +91 6294637508</div><div class="b btn ghost">View Instagram ↗</div></div>
+              <div class="row"><div class="b">Phone</div><div class="b">Instagram</div><div class="b">Coach</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">10 · Footer</span>
+          <div class="row"><div class="b">Wordmark · Coaching by Sagnik Das</div><div class="b">Footer navigation (2 columns)</div><div class="b">Instagram link · copyright · credits</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= MOBILE ================= -->
+    <div class="board mobile">
+      <h2>Mobile</h2>
+      <div class="frame">
+
+        <div class="sec">
+          <span class="tag">1 · Navigation</span>
+          <div class="row fit" style="justify-content:space-between;align-items:center"><div class="b h" style="font-size:12px">Power Protocol</div><div class="b">Menu ☰</div></div>
+          <div class="b t" style="margin-top:6px">Tap opens a full-screen list of the 8 links + Start coaching</div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">2 · Hero</span>
+          <div class="col">
+            <div class="b img" style="min-height:150px">Coach photo, full width</div>
+            <div class="b h" style="font-size:26px;margin-top:-26px;position:relative">Forged.<br>Not given.</div>
+            <div class="b t">Supporting copy · brand line</div>
+            <div class="b btn">Start coaching</div>
+            <div class="b btn ghost">Explore programs</div>
+            <div class="g2"><div class="b t">01 Powerlifting</div><div class="b t">02 Powerbuilding</div><div class="b t">03 Bodybuilding</div><div class="b t">04 Return</div></div>
+          </div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">3 · Coach</span>
+          <div class="mrail">02 <small>The Coach</small></div>
+          <div class="col"><div class="b img" style="min-height:120px">Deadlift photo</div><div class="b h">The mind behind the protocol.</div><div class="b">Lead quote</div><div class="b t">Biography</div><div class="b">Facts (stacked)</div></div>
+        </div>
+
+        <div class="sec alt">
+          <span class="tag">4 · Programs</span>
+          <div class="mrail">03 <small>Programs</small></div>
+          <div class="col">
+            <div class="b h">Choose your protocol.</div>
+            <div class="row fit" style="flex-wrap:wrap"><div class="b pill btn">All</div><div class="b pill">Strength</div><div class="b pill">Physique</div><div class="b pill">Return…</div></div>
+            <div class="b">Card 01 (photo + text)</div><div class="b">Card 02</div><div class="b">Card 03</div><div class="b">Card 04</div>
+            <div class="b t">One card per row. Focus and suited-to lists stack.</div>
+          </div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">5 · Method</span>
+          <div class="mrail">04 <small>The Method</small></div>
+          <div class="col"><div class="b h">Progress is a process.</div><div class="b">① Understand your goals</div><div class="b">② Evaluate where you are</div><div class="b">③ Build your plan</div><div class="b">④ Monitor and adjust</div><div class="b t">Vertical timeline, bar on the left</div></div>
+        </div>
+
+        <div class="sec alt">
+          <span class="tag">6 · Athletes</span>
+          <div class="mrail">05 <small>Athletes</small></div>
+          <div class="col"><div class="b h">Built in training. Tested in competition.</div><div class="g2"><div class="b img" style="min-height:70px">Ayushman</div><div class="b img">Sresth</div><div class="b img" style="min-height:70px">Indra</div><div class="b img">Ayushman</div></div><div class="b t">Names and captions sit under each photo</div><div class="b t">"In their own words"</div><div class="b">Quote card: Ayushman</div><div class="b">Quote card: Sresth</div><div class="b">Quote card: Indra</div><div class="b">Quote card: Ayushman</div><div class="b">Quote card: Aham Kundu (client)</div></div>
+        </div>
+
+        <div class="sec alt">
+          <span class="tag">7 · Community</span>
+          <div class="mrail">06 <small>Community</small></div>
+          <div class="col"><div class="b h">More than a program.</div><div class="b img" style="min-height:110px">Student tee</div><div class="b img">Competition day</div><div class="g2"><div class="b img" style="min-height:60px">Squat</div><div class="b img">Deadlift</div></div><div class="b">Merchandise note</div><div class="g2"><div class="b img" style="min-height:60px">On stage</div><div class="b img">Back pose</div></div><div class="b img">Barbell work</div></div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">8 · FAQ</span>
+          <div class="mrail">07 <small>FAQ</small></div>
+          <div class="col"><div class="b h">Know the process.</div><div class="b">Question 1 ＋</div><div class="b">Question 2 ＋</div><div class="b">… 6 questions</div></div>
+        </div>
+
+        <div class="sec alt">
+          <span class="tag">9 · Contact</span>
+          <div class="mrail">08 <small>Contact</small></div>
+          <div class="col"><div class="b h">Your next chapter starts here.</div><div class="b t">Supporting text</div><div class="b btn">Enquire about coaching ↗</div><div class="b btn ghost">Call +91 6294637508</div><div class="b btn ghost">View Instagram ↗</div><div class="b">Phone · Instagram · Coach</div></div>
+        </div>
+
+        <div class="sec">
+          <span class="tag">10 · Footer</span>
+          <div class="col"><div class="b">Wordmark · tagline</div><div class="b">Navigation (2 columns)</div><div class="b">Instagram · copyright</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <ul class="note">
+    <li><strong>Tablet (641px to 960px):</strong> the left rail becomes a single row above each section; two-column sections stack; the method timeline, athlete grid and footer use two columns; the hamburger menu is used up to 1280px.</li>
+    <li><strong>Photo lightbox:</strong> every athlete and community photo opens in a full-screen viewer with previous, next and close controls.</li>
+    <li><strong>Enquiries:</strong> enquiry buttons open the Power Protocol Instagram profile in a new tab, and the call button dials +91 6294637508. There is no form, email or checkout.</li>
+  </ul>
+</body>
+</html>
